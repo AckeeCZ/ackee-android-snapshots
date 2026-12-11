@@ -5,11 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
+## BOM [3.3.0-paparazzialpha05] - 2026-12-11
 
 Adds the Pixel 9 Pro Fold's unfolded inner display as a snapshot device. An unfolded foldable is wider
 than Material's Expanded breakpoint (840dp) but much narrower than a tablet in landscape, so a layout
 that branches on width can behave differently there than on either device already offered.
+
+The change is purely additive: the existing devices and golden names are unchanged, so goldens do not
+need re-recording. `framework` and `paparazzi` are released at `3.3.0`, `annotations` at `3.2.0`.
 
 ### annotations
 - Added the `PreviewDevice.Pixel9ProFoldPortrait` / `PreviewDevice.Pixel9ProFoldLandscape` inline
